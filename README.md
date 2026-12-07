@@ -33,5 +33,5 @@ Refer to `AWS-KMS-Asymmetric-Encryption-Report.pdf` for detailed implementation 
 ### create KMS key
 ### download public key
 ### Encrypt file
-[![Encrypt](Screenshot/encrypt.png)](Screenshot/encrypt.png)
+[![encrypt](Screenshot/encrypt.png)](Screenshot/encrypt.png)
 ### Decrypt file
