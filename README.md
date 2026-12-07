@@ -1,1 +1,30 @@
-# AWS-KMS-Asymmetric-encryption
+# AWS KMS – Asymmetric Encryption
+
+## Project Overview
+This project demonstrates asymmetric encryption using AWS Key Management Service (KMS). An asymmetric key pair is used to encrypt and decrypt a sample text file securely.
+
+## AWS Services & Tools
+- AWS KMS
+- Amazon EC2
+- AWS IAM
+- Linux
+- PuTTY
+
+## Implementation
+1. Created an asymmetric key in AWS KMS.
+2. Configured an IAM role with the required KMS permissions.
+3. Attached the IAM role to an EC2 instance.
+4. Retrieved the public key from AWS KMS.
+5. Created a sample file (`secret.txt`).
+6. Encrypted the file using the public key.
+7. Decrypted the encrypted data using AWS KMS.
+8. Verified the original data after decryption.
+
+## Architecture
+See the ![AWS Architecture](Architecture.png) file in this repository.
+
+## Project Outcome
+Successfully implemented asymmetric encryption and decryption using AWS KMS, gaining practical experience in key management, IAM permissions, and data security.
+
+## Documentation
+Refer to `AWS-KMS-Asymmetric-Encryption-Report.pdf` for detailed implementation steps and screenshots.
