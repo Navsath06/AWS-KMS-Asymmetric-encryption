@@ -21,13 +21,13 @@ This project demonstrates asymmetric encryption using AWS Key Management Service
 8. Verified the original data after decryption.
 
 ## Architecture
-[Click here to view architecture](Screenshots/KMS architecture.png)
+![Click here to view Encrypt screenshot]![(Screenshots/KMS architecture.png)]
 
 ## Project Outcome
 Successfully implemented asymmetric encryption and decryption using AWS KMS, gaining practical experience in key management, IAM permissions, and data security.Lets see the outcome 
 
 ## Documentation
- [Click here to view the AWS KMS Project Report (PDF)](Secure File Encryption and Decryption using AWS KMS.pdf) for detailed implementation steps.
+![View Project Report]![(Secure File Encryption and Decryption using AWS KMS.pdf)] for detailed implementation steps.
 
 ## Projects screenshots
 ### 1. Encrypt file
